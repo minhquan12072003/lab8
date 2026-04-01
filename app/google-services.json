@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "584995910522",
+    "project_id": "loginandsignup-edeb0",
+    "storage_bucket": "loginandsignup-edeb0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:584995910522:android:67dc69f9f8104d1bd85cc3",
+        "android_client_info": {
+          "package_name": "com.example.loginandsignup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChRciFwWk0cWjwxFDkHAaJMNFZbLniT7c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
